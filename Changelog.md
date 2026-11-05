@@ -14,7 +14,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ### Added
 
-**Repository structure (mirrors polar-bear-rig-hft standards)**
+**Repository structure (mirrors rig-hft standards)**
 
 - `rustfmt.toml` - code-style rules: 100-col, Rust 2024 edition, crate-level imports, Unix newlines
 - `.clippy.toml` - Clippy config: MSRV 1.93.1, cognitive complexity threshold 30, too-many-arguments threshold 10
